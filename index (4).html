@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ILRGL 1100 final exam prep</title>
+<meta name="claude:search" content="A study room for an introductory U.S. labor history final exam. It has flip-through flashcards for every term identification and essay question, with what, when and significance on the back, and an untimed practice exam: ten term identifications and three essays answered in order, then graded with feedback. Bold poster-style red, black and white design. Also called a flashcard deck, mock exam or exam simulator.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Archivo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#141414,#f1f1f1);--mut:light-dark(#585858,#ababab);--line:light-dark(#e2e2e2,#2e2e2e);--red:light-dark(#c8102e,#ff6464);--band:light-dark(#c8102e,#8e0c22);--soft:light-dark(#f5f4f1,#1b1b1b);--ok:light-dark(#11704a,#55c993)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Oswald,Impact,"Arial Narrow",sans-serif;font-weight:600;line-height:1.05;margin:0}
+button,select,textarea{font:inherit;color:inherit}
+button{min-height:44px;padding:0 16px;border:2px solid var(--ink);background:transparent;cursor:pointer;font-weight:700;border-radius:0}
+button.p{background:var(--ink);color:var(--bg)}button:disabled{opacity:.4;cursor:default}
+button:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.w{max-width:1100px;margin:0 auto;padding:0 16px}.mut{color:var(--mut)}.tag{font-size:14px;font-weight:700;color:var(--red);margin:0 0 8px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{background:var(--band);color:#fff;padding:28px 0 0}
+header h1{font-size:clamp(34px,6vw,52px)}
+header p{margin:8px 0 20px;max-width:62ch;opacity:.92}
+.tabs{display:flex;gap:4px;flex-wrap:wrap}
+.tabs button{border:0;background:rgba(0,0,0,.22);color:#fff;font-family:Oswald,sans-serif;font-size:19px;padding:0 22px}
+.tabs button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+</style>
+<header><div class="w">
+<h1>ILRGL 1100 final: study room</h1>
+<p>All 81 terms on your updated list and all 8 essay questions, with answers drawn from the lecture slides. Then take an untimed practice exam in the study-guide format and get it graded.</p>
+<div class="tabs" role="tablist"><button data-v="cards" role="tab" aria-selected="true">Flashcards</button><button data-v="exam" role="tab" aria-selected="false">Practice exam</button></div>
+</div></header>
+
+<style>
+#cards{padding:24px 0 48px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+.chips button{flex:none;min-height:40px;border-width:1.5px;font-weight:600;font-size:15px;padding:0 14px}
+.chips button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.stage{margin-top:18px;display:grid;gap:14px}
+.card{border:3px solid var(--ink);min-height:min(440px,70vh);background:var(--bg);cursor:pointer;display:flex;position:relative;box-shadow:8px 8px 0 var(--red)}
+.face{padding:clamp(20px,4vw,40px);width:100%;align-self:center;animation:fade .18s ease}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.front{text-align:center}.front h2{font-size:clamp(32px,6vw,52px)}
+.front .q{font-family:Archivo,sans-serif;font-weight:700;font-size:clamp(20px,3vw,27px);line-height:1.3;max-width:34ch;margin:0 auto}
+.hint{color:var(--mut);margin:18px 0 0;font-size:15px}.kn{color:var(--ok);font-weight:700;margin:10px 0 0}
+.back h3{font-size:clamp(24px,3.6vw,34px);margin-bottom:14px}
+dl{margin:0;display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px 18px}
+dt{font-weight:700;color:var(--red)}dd{margin:0;max-width:70ch}
+@media(max-width:600px){dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:12px}}
+.out p{margin:0 0 10px;max-width:72ch}.out ol{margin:0 0 10px;padding-left:22px;max-width:72ch}.out li{margin-bottom:8px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ctl .sp{flex:1}#count{font-weight:700;font-variant-numeric:tabular-nums}
+.ok{border-color:var(--ok);color:var(--ok)}
+</style>
+<main>
+<section id="cards"><div class="w">
+<div class="chips" id="chips"></div>
+<div class="stage">
+<div class="card" id="card" tabindex="0" role="button" aria-label="Flashcard, press to flip"></div>
+<div class="ctl">
+<button id="prev" aria-label="Previous card">←</button><button class="p" id="flip">Flip</button><button id="next" aria-label="Next card">→</button>
+<span id="count"></span><span class="sp"></span>
+<button id="shuf">Shuffle</button><button id="know" class="ok">Got it</button>
+</div>
+<p class="mut" style="margin:0;font-size:14px">Keys: ← → to move, space to flip, K to mark “got it”. Cards you mark leave the “Still learning” pile.</p>
+</div>
+</div></section>
+
+<style>
+#exam{padding:24px 0 56px}
+.intro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:760px){.intro{grid-template-columns:minmax(0,1fr)}}
+.intro h2{font-size:clamp(30px,5vw,44px);margin-bottom:12px}
+.box{border:3px solid var(--ink);padding:20px;box-shadow:8px 8px 0 var(--red)}
+.box h3{font-size:22px;margin-bottom:10px}.box ul{margin:0;padding-left:20px}.box li{margin-bottom:6px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.prog{height:8px;background:var(--line);margin-bottom:18px}.prog div{height:100%;background:var(--red)}
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:20px}
+.pills button{min-height:36px;min-width:36px;padding:0 8px;border-width:1.5px;font-size:14px}
+.pills .done{background:var(--soft)}.pills .cur{background:var(--ink);color:var(--bg)}
+.qh{font-size:clamp(30px,5vw,46px);margin-bottom:12px}.qe{font-family:Archivo,sans-serif;font-weight:700;font-size:clamp(20px,2.8vw,25px);line-height:1.3;max-width:52ch;margin:0 0 12px}
+.abc{display:flex;gap:8px 18px;flex-wrap:wrap;margin:0 0 14px;padding:0;list-style:none;color:var(--mut);font-size:15px}
+textarea{width:100%;border:2px solid var(--ink);background:var(--bg);padding:14px;font-size:16px;line-height:1.6;resize:vertical;border-radius:0}
+.nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}.nav .sp{flex:1}
+.warn{border-left:5px solid var(--red);background:var(--soft);padding:14px 16px;margin-top:14px}
+</style>
+<section id="exam" hidden><div class="w" id="ex"></div></section>
+
+<style>
+.score{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:3px solid var(--ink);margin:6px 0 26px}
+.score div{padding:16px 18px;border-right:3px solid var(--ink)}.score div:last-child{border-right:0;background:var(--band);color:#fff}
+.score b{display:block;font-family:Oswald,sans-serif;font-size:clamp(30px,6vw,48px);line-height:1}
+.score span{font-size:14px;font-weight:600}
+@media(max-width:560px){.score{grid-template-columns:minmax(0,1fr)}.score div{border-right:0;border-bottom:3px solid var(--ink)}}
+.res{border-top:2px solid var(--ink);padding:16px 0 20px}
+.res h3{font-size:24px;display:flex;gap:12px;justify-content:space-between;align-items:baseline;flex-wrap:wrap}
+.pts{font-family:Oswald,sans-serif;color:var(--red);white-space:nowrap}
+.dropped{color:var(--mut)}.dropped .pts{color:var(--mut)}
+.yours{white-space:pre-wrap;background:var(--soft);padding:12px 14px;margin:10px 0;max-height:320px;overflow:auto;font-size:15px}
+.fb p{margin:6px 0;max-width:75ch}.fb ul{margin:6px 0;padding-left:20px;max-width:75ch}
+.chk{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}.chk span{font-size:13px;font-weight:700;padding:3px 9px;border:1.5px solid currentColor}
+.c-ok{color:var(--ok)}.c-partial{color:#b7791f}.c-missing{color:var(--red)}
+details{margin-top:8px}summary{cursor:pointer;font-weight:700;min-height:32px}
+select{min-height:44px;border:2px solid var(--ink);background:var(--bg);padding:0 10px;font-size:16px}
+.wait{color:var(--mut);font-style:italic}
+</style>
+</main>
+
+<script>
+{
+const E={c:"Colonial era & slavery",g:"Gilded Age",p:"Progressive Era & WWI",n:"1920s & New Deal",w:"WWII & postwar",m:"1960s–1990s"};
+const T=[
+["Enclosure of the commons","c","Conversion of England’s common lands, where peasants grazed livestock and grew food, into private fenced property, much of it commercial sheep pasture feeding the wool and textile trade. A feudal “counter-revolution” after plague-era labor shortages had given peasants leverage.","1400s–1600s, late feudal and early modern England.","Pushed peasants off the land and into textile mills and wage labor, and created the surplus population that came to North America as indentured servants (the Americas as an “escape valve”). Shows that capitalism’s wage-labor class was made through dispossession: people sold their labor because they lost access to land."],
+["Encomienda","c","Spanish colonial forced-tribute system: the crown “granted” individual Spaniards (encomenderos) the right to extract labor and tribute from Indigenous people, framed as protection and Christianization. Legally distinct from owning people (chattel slavery).","1500s–1600s, Spanish colonies including the Southwest.","Shows that coerced, not free, labor defined early American work. Spain deliberately exploited Indigenous labor, which provoked uprisings such as Popé’s Rebellion (proto-strikes). Contrast with British colonies, which focused on land removal over extracting Indigenous labor."],
+["Popé’s Rebellion (Pueblo Revolt)","c","Uprising planned by Popé, a Pueblo medicine man imprisoned by the Spanish, in which Pueblo people destroyed Spanish settlements in present-day New Mexico and drove the Spanish out.","1680; Spain did not reconquer New Mexico for 12 years.","One of the most successful Indigenous revolts against settler colonialism and forced labor (encomienda) in North America. Can be read as a proto-strike: collective resistance to coerced labor long before formal unions."],
+["Industrial Revolution","c","Shift from hand production to machine production powered by steam and water, with the growth of the factory system starting in textiles (for example the Lowell mills).","Began in Britain around 1760 and reached the U.S. in the early 1800s (roughly 1760s–1840s).","Created the modern wage-labor system and a permanent class of propertyless wage workers; moved production from households to factories and national markets; deepened inequality. “Separate spheres” ideology made women cheaper to employ. Workers answered with trade societies, turnouts and Workingmen’s Parties."],
+["Indentured servitude","c","Contract labor in which migrants worked a fixed term in exchange for passage, with land promised at the end. Three types: those who signed in Europe, redemptioners and convicts. About half of colonists came this way; the main labor force on Chesapeake tobacco farms.","1600s, especially the Chesapeake and Middle Colonies.","A temporary fix for colonial labor shortages that depended on enclosure in Europe. Broken land promises (fewer than 20% got land) bred discontent that exploded in Bacon’s Rebellion, after which elites turned to slavery. Shows coercion defined early American labor."],
+["Bacon’s Rebellion","c","Uprising of former indentured servants, joined by about 10% of enslaved men, against Virginia’s elites over broken land promises, taxes, political exclusion and refusal to back expansion. Rebels attacked Native communities and burned Jamestown.","1676.","Elites came to fear interracial solidarity among laborers and the volatility of indenture, so they expanded slavery and passed laws hardening racial lines (1662 partus sequitur ventrem, 1705 Virginia Slave Codes). The turn to slavery was partly a political choice to divide workers; race began to overshadow class."],
+["Chattel slavery","c","Slavery in which enslaved status is permanent and heritable: the enslaved person becomes another person’s personal, movable property. Codified in laws such as the 1705 Virginia Slave Codes.","Late 1600s through the Civil War (13th Amendment, 1865).","U.S. slavery was racial, hereditary and totalizing, unlike older slaveries. Enslaved labor built the nation and powered global capitalism (cotton fed British and New England mills); plantations ran as “factories in the field.” Slavery and anti-Black racism reinforced each other, dividing the working class."],
+["Middle passage","c","The forced transport of enslaved Africans across the Atlantic. About 12.5–15 million people were trafficked and about 1.8 million died at sea; ships were sites of routine violence, with mutinies on about 10% of voyages.","1400s–1800s.","The slave ship worked as a “factory” for plantation labor and racial formation; it was the base of the Atlantic slave economy. Mutinies show enslaved people resisting as workers from the start."],
+["“Psychological wage”","c","W. E. B. Du Bois’s concept that poor white workers received a “psychological wage” of whiteness: social status from being white and not enslaved, in place of material gains.","Du Bois wrote it in 1935 (Black Reconstruction), describing the 19th century and after.","Explains how extreme racial inequality masked class inequality among white people and built cross-class white identity. A recurring barrier to working-class solidarity, visible later in AFL exclusion and wartime hate strikes."],
+["Self-emancipation as a “general strike”","c","Du Bois’s argument that enslaved people freed themselves during the Civil War by withdrawing their labor across worksites and fleeing to Union lines, sometimes destroying plantation property and the means of production.","Civil War, 1861–1865 (Du Bois’s argument, 1935).","Recasts enslaved people as workers and emancipation as a mass labor action they carried out themselves, not a gift. Links slavery to labor history and shows withdrawal of labor as the core source of worker power."],
+["Convict leasing","g","Using the 13th Amendment loophole (slavery allowed as punishment for crime), Southern states arrested Black men and women for minor, often unproven offenses and leased the prisoners to private employers.","After the Civil War, from Reconstruction into the early 1900s.","One of the coercive systems the South built under the banner of contract freedom; kept Black workers in conditions resembling slavery. The NLU and Knights of Labor called for abolishing convict labor."],
+["Vagrancy laws","g","Postwar Southern laws that criminalized “idleness”: quitting work could mean arrest and forced return to an employer.","Late 1860s, Reconstruction (Black Codes).","Expose the contradiction of “freedom of contract”: formally free freedpeople were forced into labor contracts. Together with debt peonage, violence and convict leasing, they rebuilt slavery-like coercion."],
+["Second Industrial Revolution","g","Rapid post–Civil War expansion built on coal, oil, metals and timber, railroads and steel, as firms grew from regional to national.","About 1870–1914, the decades after the Civil War.","Produced unprecedented wealth concentration (the Gilded Age), deskilling and alienation, and a largely immigrant industrial workforce. Gave rise to the first national labor organizations: the NLU, Knights of Labor and AFL."],
+["Eight-hour day movement","g","Campaign to limit the workday by law, driven first by the National Labor Union and eight-hour leagues (an 1868 federal eight-hour law for arsenals and navy yards), peaking in nationwide demonstrations on May 1, 1886.","1860s–1880s.","Built a shared political demand across trades, but laws were gutted by “special contract” loopholes and the movement collapsed after the Haymarket backlash. Shows the limits of political strategies without economic power; the goal was finally reached with the Adamson Act (rail, 1916) and the FLSA (1938)."],
+["Transcontinental railroad","g","Rail line linking the Atlantic and Pacific, authorized by the 1862 Pacific Railway Act. The Central Pacific (western leg, about 90% Chinese labor) and Union Pacific (Civil War veterans, European immigrants) met at Promontory Summit, Utah.","Built after the Civil War; completed May 10, 1869.","Knit the nation together, speeding industrial capitalism and empire. Built through dangerous, racially ranked labor (Chinese workers paid about 25% less; 150–1,000 deaths) that was erased from the celebratory photos. The nation’s dependence on rail gave workers great disruptive power."],
+["Railroad Chinese Strike","g","About 3,000 Chinese Central Pacific workers laid down their tools, demanding wage parity with white workers and a shorter workday. The company broke the strike by withholding food, aided by Chinese headmen.","1867.","The company quietly raised pay afterward. An assertion of Chinese dignity and agency against a racial wage hierarchy that inspired later activism, set against citizenship exclusion (1790 Naturalization Act, 1882 Chinese Exclusion Act)."],
+["Great Railroad Strike of 1877","g","Began when Baltimore & Ohio workers in Martinsburg, West Virginia, walked out over wage cuts and spread to nearly every line: battles in Baltimore and Pittsburgh and a peaceful, interracial general strike in St. Louis. President Hayes sent federal troops; about 100,000 workers took part.","July 1877, during the depression of 1873–1877.","The first U.S. labor conflict to spread into a national uprising and the largest strike to that point. Less a coordinated strike than an outpouring of class anger over workers’ share of the nation’s wealth. Set the pattern of federal troops breaking strikes."],
+["Knights of Labor","g","Labor organization founded by nine Philadelphia tailors, led by Uriah Stephens and then Terence Powderly. Open to all wage earners regardless of skill, race or gender (but barred lawyers, bankers and liquor sellers). Pushed the eight-hour day, cooperatives, equal pay and an end to child and convict labor; preferred arbitration to strikes.","Founded 1869; peaked in 1886 at over 700,000 after the 1885 Wabash victory over Jay Gould; collapsed by the 1890s.","The most inclusive 19th-century labor body, foreshadowing industrial unionism and teaching workers to see themselves as wage earners first. Weakened by Haymarket, the employer counterattack, internal blunders and violent defeats such as the 1887 Sugar Cane Strike; craft unionists left for the AFL."],
+["1887 Sugar Cane Strike","g","Black sugarcane workers in Louisiana, organized into seven Knights of Labor locals, struck at peak harvest after planters refused their wage demands. The governor sent all-white militias that killed 30–60 unarmed strikers in the “Thibodaux Massacre.”","1887.","Shows the limits of the Knights’ power and the violent racial repression of Black labor in the South. Black farmworkers in the South would not try to unionize again until the 1930s (Share Croppers’ Union)."],
+["American Federation of Labor","g","Federation of craft unions formed by unions frustrated with the Knights, led by Samuel Gompers. Stressed trade-union autonomy, skilled workers, “bread and butter” gains and strikes timed to prosperity. Most member unions barred Black workers, and it backed Asian exclusion.","Founded 1886; the dominant federation into the 1930s; merged with the CIO in 1955.","Its conservative craft unionism outlasted the Knights and the radicals and set the model for U.S. unionism. But it excluded unskilled, immigrant, women and Black workers, and its inability to organize mass-production industry led to the CIO split (1935–37)."],
+["Samuel Gompers","g","Cigar maker (Cigar Makers International Union) who was the AFL’s first president. Convivial and tight-fisted, he favored conservative unionism focused on skilled workers’ immediate gains. Refused Debs’s call for a general strike during Pullman (1894) and cheered the repression of the IWW.","AFL president 1886–1924.","Embodies AFL craft or business unionism: durable but exclusionary. His career shows the tension between economic and political strategies (the AFL eventually backed Wilson in 1912) and labor’s use of anti-radicalism to seem respectable."],
+["Gilded Age","g","Period of extreme wealth inequality produced by the Second Industrial Revolution: in 1890 the richest 10% owned 77% of the nation’s wealth.","1870s–1900s.","Concentrated corporate power provoked mass worker mobilization (1877, Haymarket, Homestead, Pullman) and coordinated repression by employers and the state, setting the terms of late-19th-century class conflict."],
+["Haymarket Square","g","After police killed workers at McCormick Harvester during eight-hour strikes, anarchists called a rally in Chicago. As it broke up, someone threw a bomb at police; in the gunfire 7 officers and 4 workers died. Eight anarchists were convicted in a sham trial and several hanged; Governor Altgeld later pardoned the survivors.","May 4, 1886.","The backlash defeated the eight-hour movement and damaged the Knights of Labor. Taught employers and politicians that charges of radicalism could undermine the labor movement, a tactic repeated in the Red Scares."],
+["Homestead","g","Strike and lockout at Carnegie Steel’s Homestead, Pennsylvania, works. Henry Clay Frick cut wages, fenced the plant (“Fort Frick”) and locked out the Amalgamated Association (AFL). 300 Pinkertons were beaten off in a gun battle, but state troops and martial law let 2,000 strikebreakers in; Berkman’s attempt to assassinate Frick turned opinion.","1892.","The union was crushed after four months; steelworkers had no effective union until the 1930s (SWOC). Shows the employer–state alliance and how the steel industry was built to resist unions (Fink vs. White debate over contingency)."],
+["Eugene Debs","g","Railroad worker from Terre Haute and officer of the Brotherhood of Locomotive Firemen who founded the American Railway Union in 1892 and led the 1894 Pullman boycott. Jailed for conspiracy, he became a socialist and ran for president five times (6% in 1912).","1890s–1920s.","Symbol of industrial unionism and socialist politics. His radicalization shows how federal repression (injunctions, troops) pushed labor leaders left."],
+["American Railway Union","g","Industrial union founded by Debs to organize all railway workers regardless of craft (but only white workers). After beating the Great Northern it reached 150,000 members in 18 months, then led the nationwide boycott of Pullman cars.","1892–1894.","Showed the power of industrial over craft unionism. Destroyed by the General Managers’ Association, a federal injunction under the Sherman Antitrust Act, federal troops and Gompers’s refusal to call a general strike; showed courts and injunctions as strike-breaking weapons."],
+["Lochner Era","p","Period when the Supreme Court struck down labor regulations as violating “freedom of contract”: Lochner v. New York (1905, maximum hours), Loewe v. Lawlor (1908, Sherman Act applied to unions), Adkins v. Children’s Hospital (1923, minimum wage for women). Exception: Muller v. Oregon (1908) upheld women’s hours limits.","1897–1937; ended with NLRB v. Jones & Laughlin Steel (1937).","Courts deepened the unequal power between capital and labor by clinging to an imaginary world of free bargaining, blocking Progressive reform. A clear case of the state upholding employers’ idea of freedom as freedom of contract until the New Deal."],
+["Industrial Workers of the World (IWW)","p","The “Wobblies,” a radical union founded in Chicago by activists who rejected the AFL: “The working class and the employing class have nothing in common.” Rejected politics for direct economic action to overthrow capitalism; open to all regardless of skill, race, gender or nationality (about 60,000 at its prewar peak).","Founded 1905; strongest in the 1910s; crushed by wartime repression in 1917–18.","Won at Lawrence (1912) and improved conditions in western mines, lumber camps and fields; its spirit mattered more than its size. Gave momentum to industrial unionism that the CIO drew on in the 1930s, and became the main target of wartime repression and the Red Scare."],
+["William “Big Bill” Haywood","p","Charismatic co-founder, leader and strategist of the IWW and architect of its industrial unionism. At Lawrence he told strikers “There is no foreigner here except the capitalists.” Sentenced to 20 years in the 1918 mass trials, he skipped bail and fled to Soviet Russia.","1905–1918.","Personifies the IWW’s class-struggle radicalism and multiethnic solidarity, and the federal government’s wartime crackdown on radicals."],
+["Sedition Act","p","WWI law making it a crime to speak or write ill of the government or military, encourage resistance or promote enemy causes. Passed alongside the Espionage Act (1917) and the Immigration Act (1918).","1918.","Gave legal cover to prosecute radicals; helped crush the IWW and Socialist Party, neither of which regained prewar influence. Shows wartime state repression of labor radicalism."],
+["Bisbee Deportation","p","A sheriff and deputized posse in Bisbee, Arizona, rounded up about 1,200 striking copper miners (some, not all, IWW), loaded them into cattle cars and dumped them in the New Mexico desert.","July 1917.","A federal inquiry found it illegal, but a federal court dismissed the case: vigilante and state repression of strikers and Wobblies went unpunished in wartime."],
+["Seattle General Strike of 1919","p","After 35,000 waterfront workers walked out, Seattle’s Central Labor Council called a general strike in solidarity: 60,000 workers shut down the city. The mayor brought in troops and deputies, and the strike ended after five days on AFL advice; the mayor called it a Bolshevik plot.","February 1919.","Part of the 1919 strike wave showing workers’ pent-up frustration. Because general strikes carried a whiff of revolution, it was branded Bolshevism, feeding the Red Scare and the Palmer Raids."],
+["Palmer Raids","p","Raids led by Attorney General A. Mitchell Palmer and a new radical division under J. Edgar Hoover: about 10,000 people arrested in 30+ cities and many deported. No plot to overthrow the government was found.","1919–1920 (First Red Scare).","Pinned the badge of radicalism and un-Americanism on the labor movement, strengthening employers’ case for the open shop and freedom of contract. Gompers’s red-baiting helped them; contributed to labor’s 1920s decline."],
+["Uprising of 20,000","p","Strike of about 20,000 shirtwaist makers in New York, mostly teenage Russian Jewish and Italian immigrant women, organized by the ILGWU and sparked by Clara Lemlich’s call at Cooper Union. The WTUL’s “mink brigade” of wealthy women joined the picket lines.","November 1909 to early 1910.","The largest women’s strike to that point. Mixed results, but the ILGWU became one of the largest, most militant unions and the 1909–1919 “girls’ uprising” followed. Showed women as militant workers and that industrial unionism could work; negotiators dropped safety demands, a gap exposed by Triangle."],
+["Triangle Shirtwaist Factory","p","Fire in the Triangle factory near Washington Square; locked doors and few exits trapped workers. 146 died, mostly young immigrant women (average age 19). The owners were acquitted of manslaughter.","March 25, 1911.","Led to the New York Factory Investigating Commission (Frances Perkins) and new safety laws. Discredited the Lochner-era idea that business would police itself; Perkins said the New Deal began that day."],
+["Lawrence 1912 Textile Strike","p","A pay cut set off a walkout of about 20,000 multiethnic textile workers at American Woolen and other mills in Lawrence, Massachusetts. The IWW organized relief, soup kitchens and committees by nationality and sent strikers’ children to families in other cities; police clubbed a group of departing children.","January–March 1912.","A major IWW victory (raises, overtime pay, limits on speed-ups) that proved solidarity across ethnic lines (“I have no country. I am IWW”). Contrast with the Wobblies’ defeat at Paterson in 1913."],
+["Frederick Winslow Taylor","n","Engineer and chief theorist of scientific management (Taylorism): time-and-motion studies to find the most efficient way to do each task, breaking work into small, closely supervised units.","Developed in the early 1900s; spread in the 1910s–1920s.","Moved knowledge of production from workers to management, deskilling work and weakening labor’s leverage (Braverman). Claimed scientific neutrality but reinforced managerial control."],
+["Deskilling","n","Breaking skilled craft work into simple, repetitive tasks done by less-skilled workers, through machinery (for example the sewing machine), Taylorism and the assembly line.","From the Second Industrial Revolution (late 1800s), intensifying in the 1910s–1920s and again with postwar automation.","Brought alienation and loss of control, enlarged the unskilled workforce and undercut craft unions’ leverage, ultimately pushing labor toward industrial unionism (CIO)."],
+["Industrial Democracy","n","The idea of applying democratic principles to industrial relations. Coined by Beatrice and Sidney Webb; unlike Taylorists, its adherents believed unions had a place. Employers adapted it through company unions.","Progressive Era through the 1920s.","Part of the 1920s “science of industry” that claimed neutrality but helped stabilize managerial control; strikes fell from about 3,000 (WWI) to 800 (1929). Influenced the founding of the ILR School."],
+["Collective Bargaining","n","Negotiation between a union representing workers and an employer over wages, hours and conditions. Term coined by the Webbs; early forms in 18th-century trade societies; protected by NIRA Section 7(a) (1933) and made enforceable by the Wagner Act (1935).","Concept from the late 1800s; legally protected from the 1930s; the core of the postwar bargain (1940s–70s).","The central mechanism of union power. The NLRA required good-faith bargaining, but postwar contracts traded shop-floor control for wages and benefits, and excluded workers (farm, domestic, public sector) were long denied it."],
+["Welfare Capitalism","n","Employers offered benefits (stock, health insurance, clinics, pensions, recreation) to build loyalty and keep unions out, promising labor–management harmony.","1910s–1920s; collapsed in the Great Depression.","Tied workers’ security to employer goodwill and favored higher-paid white men. Its collapse after 1929 exposed the need for public social insurance (Social Security). Both weakened labor and reflected its weakness."],
+["Company unions","n","Employer-created “unions,” most often Employee Representation Plans: joint committees where workers could voice concerns but management had the final say.","Spread in the 1910s–1920s; flourished under the NIRA; banned by the Wagner Act (1935) as an unfair labor practice.","Framed as industrial democracy but designed to weaken collective power. The NIRA’s failure to stop them was a key reason for the NLRA."],
+["Railway Labor Act","n","Law guaranteeing railroad workers the right to organize and bargain collectively, creating the National Mediation Board and mandatory “cooling-off” periods with no strikes or lockouts.","1926.","Embodied 1920s faith in “scientific” labor relations after decades of rail conflict. Workers won rights but lost real power (strikes restricted); it bureaucratized labor relations and foreshadowed the NLRA’s contradictions."],
+["Share Croppers’ Union","n","Communist Party–organized union of Alabama sharecroppers, mostly Black, demanding food advances, the right to market crops, garden plots, cash wages ($1/day), rest periods and schooling. Reached about 10,000 members and 70+ locals despite Klan violence.","1931–mid 1930s.","Militant organizing from the margins during the Depression and the first Southern Black farmworker unionism since the 1887 Thibodaux Massacre. Shows the CP’s interracial organizing and why the NLRA’s exclusion of farmworkers mattered."],
+["Repatriation","n","Removal of 350,000–2 million people of Mexican descent to Mexico (up to 60% U.S. citizens), some voluntary but much coerced through relief denial, firings, hiring preferences for white workers and raids (82,000 formally deported).","1930s, the Great Depression.","Economic crisis intensified struggles over race and citizenship as employers and officials privileged white men. Reversed when the U.S. recruited Mexican workers again (Bracero Program): migrant labor treated as a disposable reserve."],
+["First New Deal","n","FDR’s experimental, improvised programs to stop collapse and cut unemployment, focused on economic coordination. Key labor law: the NIRA with Section 7(a).","1933–1934.","Moved the government further than ever to protect organizing, setting off an organizing wave and the 1934 strikes. But labor rights were secondary to recovery and lacked enforcement; the Supreme Court struck down the NIRA in 1935 (Schechter)."],
+["Second New Deal","n","More coherent program to tackle structural inequality and the imbalance of power between labor and capital: the Wagner Act, Social Security Act and WPA (1935) and the FLSA (1938).","1935–1938.","Shift from experiment to enforceable labor law; the federal government legitimized unions for the first time. Exclusions won by Southern Democrats (farm and domestic workers) built in racial and gender inequality. Upheld by the Court, ending the Lochner Era."],
+["National Industrial Recovery Act (NIRA)","n","Let industries write federally approved “codes of fair competition” setting wages, hours and prices, overseen by the National Recovery Administration (Blue Eagle). Section 7(a) guaranteed the right to organize and bargain, freedom from employer interference and majority rule.","1933; struck down in Schechter Poultry v. U.S. (1935).","The furthest any U.S. government had gone in protecting workers’ rights: “The President wants you to join the union!” sparked organizing and the 1934 strikes. But it had no teeth (employers dominated code-writing and pushed company unions), which led to the Wagner Act."],
+["National Labor Relations Act (Wagner Act)","n","New Deal law guaranteeing private-sector workers the right to organize, bargain collectively and act together; set majority rule and secret-ballot elections; banned unfair labor practices (interference, company unions, anti-union discrimination, refusal to bargain); created the NLRB to run elections and enforce the law.","Passed in 1935 (Senator Robert Wagner), upheld in 1937 (Jones & Laughlin); still shapes labor relations today.","The first labor law with real enforcement power; enabled the CIO’s mass organizing in auto and steel and the era of high union density. But it excluded agricultural and domestic workers (Southern Democrats), with long-term racial consequences, and was narrowed by Taft-Hartley (1947). Shows law can both empower and constrain worker movements."],
+["Works Progress Administration (WPA)","n","Massive federal jobs program that employed 3.4 million people by 1936, building infrastructure and funding arts and culture projects; Keynesian “pump-priming.”","1935 (Second New Deal), into the early 1940s.","The federal government acting as employer for the unemployed: a break with Hoover’s refusal of relief and a sign the state accepted responsibility for jobs."],
+["Social Security Act (SSA)","n","Created unemployment insurance, old-age pensions and grants to states for aid to the aged, blind, dependent children and people with disabilities. Excluded agricultural and domestic workers (Southern pressure) and civil servants; benefits were tied to full-time wage work, so most women got them through a male breadwinner.","1935.","The first time the federal government took responsibility for workers’ long-term economic security, replacing failed welfare capitalism. Its exclusions and state administration entrenched racial and gender inequality."],
+["Fair Labor Standards Act (FLSA)","n","Set a 25-cent federal minimum wage, a workweek of 44 hours falling to 40, time-and-a-half overtime and a ban on labor by children under 16 in interstate commerce; Section 14(c) allowed subminimum wages for disabled workers. Covered only about a third of workers because of exclusions.","1938.","Achieved goals labor had fought for since the eight-hour and anti–child labor movements and set uniform national standards (state protections once aimed at women and children became universal). Upheld by the Court. Exclusions partly fixed later (1974 amendments for domestic workers)."],
+["John L. Lewis","n","President of the United Mine Workers who led the insurgent push for industrial unionism at the 1935 AFL convention (punching carpenters’ chief Hutcheson), founded the Committee for Industrial Organization and recruited Communist organizers for their skill.","1930s–1940s.","Architect of the CIO breakthrough in steel and auto; embodies the split between craft and industrial unionism and the push to organize mass-production workers."],
+["Committee for Industrial Organization (later Congress of Industrial Organizations)","n","Formed inside the AFL by Lewis, Hillman, Dubinsky and Howard to organize steel, rubber and auto on industrial lines; expelled in 1937 and made a permanent federation in 1938. Won U.S. Steel (SWOC) and GM (Flint sit-down) in 1937 and Ford in 1941; banned discrimination by race, gender and nationality.","1935 to the 1955 AFL-CIO merger.","Organized mass-production workers regardless of skill, raising union density; more inclusive, welcoming Black workers, women, immigrants and leftists. Later purged left-led unions (1950), failed in Operation Dixie, and merged with the AFL."],
+["Japanese Internment","w","Executive Order 9066 removed about 120,000 Japanese Americans (two-thirds citizens) from the West Coast to camps, where they did farm, clerical and repair work for token wages; families lost farms and businesses to white growers.","1942–1945.","The wartime economy included coercive labor; shows how race, nationality and citizenship decided who counted as a free worker."],
+["Bracero Program","w","U.S.–Mexico agreement bringing Mexican guest workers to U.S. farms (up to 400,000 a year). Contracts tied workers to employers; rules on fair wages and no strikebreaking were routinely ignored by growers.","1942–1964.","Created a precarious, dependent farm workforce that weakened farmworker unions; its end in 1964 helped open the way for the UFW. A reversal of 1930s repatriation: immigration policy shaping labor markets."],
+["National War Labor Board","w","Tripartite boards to settle wartime disputes. WWI (Wilson, 1918): 5 labor, 5 management, 2 public. WWII (FDR, 1942): 12 members (4 each) enforcing the no-strike pledge and the Little Steel Formula capping raises at 15% above January 1941.","1918–1919 and 1942–1945.","Wartime labor peace through federal mediation: unions gained legitimacy and members, but wages and autonomy were held down while profits rose, leading to wildcats, the 1943 coal strike, the Smith-Connally Act and the postwar strike wave."],
+["Postwar Strike Wave (after WWII)","w","About 5 million workers struck over layoffs, inflation and lost overtime while profits ran about 2.5 times prewar levels: 750,000 steelworkers, 320,000 GM workers, meatpackers, electrical workers; Truman seized the railroads.","1945–1946.","The largest strike wave in U.S. history, demanding a share of wartime prosperity. Settlements traded higher wages and union security for management authority, setting up the postwar labor–capital accord, and provoked the backlash that produced Taft-Hartley."],
+["Taft-Hartley Act","w","Passed over Truman’s veto: banned secondary boycotts, sympathy and recognition strikes and the closed shop; let states pass right-to-work laws; required non-Communist affidavits; banned union political contributions; allowed 80-day cooling-off injunctions; created the FMCS; excluded supervisors.","1947.","Restricted union tactics, strengthened management, widened the regional (Southern) divide, purged left-led unions and pushed labor toward lobbying and bureaucratic business unionism: a key seed of labor’s decline."],
+["Labor feminism","w","Movement of women trade union activists (for example Addie Wyatt, Esther Peterson, Caroline Davis) who argued that because women bore caregiving work, fairness meant recognizing their distinct economic needs: equity, not formal equality. Pushed equal pay, protective laws, maternity rights and social welfare; clashed with middle-class Equal Rights Amendment feminists.","1940s–1960s, continuing into the 1970s.","A working-class counterpoint to equal-rights feminism (Cobble’s “class problem”). Won equal-pay clauses, the President’s Commission on the Status of Women (1961) and the Equal Pay Act (1963), and grew women’s union leadership."],
+["Lavender Scare","w","Purge of LGBTQ workers running alongside the Second Red Scare: a 1953 Eisenhower executive order barred “sexual perversion” in federal jobs as a security risk; about 5,000 federal workers fired, with surveillance and a blacklist, spreading to teachers and public employees.","Late 1940s–1950s.","Cold War gender politics enforced through employment; forced queer workers into the closet or lower-paid fields. Title VII did not protect sexual orientation until Bostock (2020)."],
+["AFL-CIO merger","w","Reunion of the AFL and CIO, with George Meany (AFL) as president and Walter Reuther (CIO) as vice president.","1955.","Ended a 20-year split, but the merged federation grew bureaucratic and politically cautious, spent less on organizing, tolerated discrimination in affiliates and ran Cold War foreign operations (“AFL-CIA”). A symbol of labor’s postwar “ossification.”"],
+["Brotherhood of Sleeping Car Porters (BSCP)","w","Union of Black Pullman porters led by A. Philip Randolph. Faced a company union and AFL exclusion (no charter until 1935), then won the first major contract for a Black-majority union. Motto: “Service, not Servitude.”","Founded 1925; first contract 1937.","Black workers organizing for dignity against a demeaning job; a base for civil rights unionism and Randolph’s March on Washington movement."],
+["A. Philip Randolph","w","Leader of the BSCP. His threatened 1941 March on Washington pushed FDR to issue Executive Order 8802 banning discrimination in defense industries and creating the FEPC; he led the 1963 March on Washington for Jobs and Freedom.","1925–1960s.","Bridged labor and civil rights and showed mass pressure could win federal action against job discrimination; pushed the AFL-CIO, which tolerated discrimination in its unions."],
+["Memphis Sanitation Workers’ Strike","m","Wildcat strike by 1,300 Black sanitation workers (AFSCME Local 1733) after Echol Cole and Robert Walker were crushed to death in a faulty truck. Mayor Loeb refused recognition; Martin Luther King Jr. was assassinated while supporting the strike. After 65 days the city signed a memo of agreement with recognition and raises.","February 12–April 16, 1968.","Fused economic and racial justice (civil rights unionism) and propelled public-sector unionism, especially AFSCME. King’s final campaign."],
+["“I Am a Man”","m","Slogan on the placards carried by Memphis sanitation strikers, asserting their dignity against dehumanizing treatment.","1968.","Spread across the labor and civil rights movements; framed labor rights as human dignity and tied race to class."],
+["Automation","m","Replacing workers with machines through corporate R&D: containerization in shipping, diesel locomotives eliminating firemen, computers making printers obsolete.","1950s–1970s.","Fewer workers doing more work, cutting bargaining power. Unions were attacked for “featherbedding”; Reuther answered that machines can’t buy cars. Contributed to deindustrialization and the erosion of union strongholds."],
+["Dodge Revolutionary Union Movement (DRUM)","m","Formed by Black workers after a wildcat at Chrysler’s Dodge Main plant in Detroit protesting unsafe conditions, speed-ups, discrimination, exclusion from skilled trades and an unresponsive UAW. Inspired other RUMs and the League of Revolutionary Black Workers (1969).","1968–early 1970s.","Black Power insurgent unionism challenging both management and union bureaucracy; exposed the postwar bargain’s costs and the UAW’s failures on race."],
+["Deindustrialization","m","Decline of manufacturing through plant closures, offshoring, automation and “runaway shops” to the nonunion South; manufacturing fell from 28% to 20% of employment (1960–1980) and the Rust Belt emerged.","Began before the 1970s; accelerated with the 1970s oil shocks, continuing through the 1980s–90s.","Destroyed labor’s strongholds (auto, steel), hit Black workers hardest and created a dual labor market of union versus precarious workers; a test labor largely failed to meet."],
+["Public sector expansion","m","Government employment grew rapidly (federal workforce doubled, state and local tripled or quadrupled, 1945–1970) in education, welfare, public health, the Cold War state and infrastructure; public employment rose from 13% to 22% of jobs (1960–1980).","1945–1980.","Public-sector unionism, built on Executive Order 10988 (1962) and state laws, became labor’s lifeline (40% covered by contracts by the mid-1980s), drawing in women and Black workers. But separate legal regimes limited bargaining and banned most strikes (PATCO)."],
+["NY’s Taylor Law","m","New York’s public employee law permitting collective bargaining but banning strikes, with the Public Employment Relations Board (PERB) resolving impasses.","1967.","A model of the separate public-sector legal regimes: high unionization but limited power to legally withhold labor."],
+["Ocean Hill-Brownsville Strike","m","New York City teachers’ (UFT) strikes after a community-controlled school board in a Black and Puerto Rican Brooklyn district removed mostly white teachers: community control against union job protections.","1968.","Revealed racial and political fractures in public education and labor, hurt teacher unions’ image and fed later charter-school arguments; a test of whether labor could address differences within the working class."],
+["Service sector expansion","m","Service jobs grew from just over half to nearly two-thirds of all jobs (1960–1980), driven by rising incomes, population growth and suburbanization; much of it low-wage work seen as “women’s work.”","1960s–1980s and after.","New jobs rarely matched the wages or security of lost industrial jobs. Women and workers of color fought back through civil rights law and new organizing (flight attendants, 9to5, domestic workers), later Justice for Janitors."],
+["Equal Employment Opportunity Commission (EEOC)","m","Agency created by Title VII of the 1964 Civil Rights Act to enforce the ban on job discrimination by race, color, religion, national origin and sex. It resisted sex cases at first (Aileen Hernandez resigned in protest) until NOW pressure after 1968; in 1969 it ruled women-only protective laws illegal.","Created 1964–65.","Shifted workers toward rights-based legal strategies that women and workers of color used to fight discrimination, sometimes in tension with union solidarity and protective labor laws."],
+["Dolores Huerta","m","Central Valley teacher turned community organizer who co-founded the National Farm Workers Association with César Chávez (later the UFW); key strategist and negotiator in the Delano strike and grape boycott. Has recently spoken about abuse by Chávez.","1960s–1970s.","Shows women’s leadership in the farmworker movement and community-based organizing among workers excluded from the NLRA."],
+["United Farm Workers (UFW)","m","Formed by merging the Mexican-American NFWA (Chávez and Huerta) and the Filipino AWOC after the 1965 Delano grape strike. Used nonviolence, marches, fasting and the grape boycott to win contracts with about 85% of grape growers by 1970; fought the Teamsters in 1973; won California’s Agricultural Labor Relations Act (1975).","Founded 1966; peak late 1960s–1970s.","Showed that marginalized workers excluded from the NLRA could win through community-based, multiracial organizing and consumer solidarity. Historians debate its decline: internal leadership failures versus structural forces."],
+["Grape Boycott","m","UFW’s nationwide consumer boycott of table grapes: it exposed farmworker exploitation, offered an alternative to strikes amid replacement workers, and was a legal secondary boycott because farmworkers were excluded from the NLRA. British dockworkers blocked shipments; Reagan and Nixon sided with growers.","1965–1970.","About 85% of grape growers signed UFW contracts by 1970. Ironically, NLRA exclusion made the boycott possible; a model of consumer solidarity."],
+["Neoliberalism","m","Political-economic philosophy of free markets, free trade and strong property rights, with the state’s role to enforce them; outcomes framed as individual effort, freedom as market participation. Grew out of 1970s stagflation (Powell memo, Volcker shock).","1970s origins; governing ideology under Reagan in the 1980s; bipartisan by the 1990s (Clinton, NAFTA, welfare reform).","Shifted power upward: deregulation, union decline, precarious work and fragmented employment (subcontracting, franchising, temps) that let firms deny responsibility for workers."],
+["PATCO","m","The Professional Air Traffic Controllers Organization struck after endorsing Reagan; he declared the strike illegal, fired more than 11,000 controllers, jailed leaders and decertified the union. Other unions did not strike in solidarity.","1981.","A turning point that signaled government and employer hostility to unions and made permanent replacement a template; exposed how fragile public-sector rights granted by the state were."],
+["North American Free Trade Agreement (NAFTA)","m","Eliminated most trade barriers among the U.S., Mexico and Canada. Factory jobs moved south while subsidized U.S. agribusiness displaced Mexican corn farmers and pushed migration north (Perot’s “giant sucking sound”).","1994.","Bipartisan neoliberal free trade: job flight from the U.S., wage suppression in Mexico and weaker unions across the continent; labor failed to stop globalization."],
+["Justice for Janitors","m","SEIU campaign organizing mostly immigrant janitors by targeting building owners rather than cleaning subcontractors, with public, militant actions; after police beat marchers in Century City (Los Angeles), opinion swung and the contractor signed. About 250,000 workers organized.","1990s (Century City, 1990).","A new organizing model for the neoliberal era: target the firms at the top of fragmented employment chains. Showed labor embracing immigrant workers (the AFL-CIO backed legalization in 2000)."]
+];
+
+const Q=[
+{L:"A",q:"Did the New Deal save the labor movement — or fatally domesticate it?",th:"The New Deal saved the labor movement by giving workers enforceable rights at its weakest moment, but because those rights were granted, bounded and later narrowed by the state, it also channeled labor into a bureaucratic, legally managed form that left it vulnerable.",b:[["Federal law rescued a movement that was collapsing.","Union membership fell from 5M (1919) to 3.5M (1923); welfare capitalism and company unions collapsed in the Depression. NIRA §7(a) (1933) sparked organizing; the Wagner Act (1935) created the NLRB, majority rule and bans on company unions; upheld in Jones & Laughlin (1937); 24K NLRB elections by 1945; membership 9M → 15M (1940–45)."],["But the law only worked because workers forced it to.","1934 strike wave (San Francisco, Minneapolis); Flint sit-down (1936–37) made GM comply with Wagner; U.S. Steel recognized SWOC. When workers relied on the state, they lost: FDR paused the 1934 textile strike and employers crushed it; sit-downs were banned in 1939 (Ahmed White’s “dialogic” argument)."],["The same framework domesticated labor.","Exclusions of farm, domestic and public workers (Southern Democrats); the RLA (1926) precedent of mediated, cooling-off bargaining; WWII NWLB no-strike pledge and Little Steel Formula; Taft-Hartley (1947) built on the NLRA to ban secondary boycotts and purge the left; the postwar bargain and business unionism."]],c:"The New Deal rescued labor institutionally, but by tying its power to state recognition it set the boundaries later used to contain it."},
+{L:"A",q:"The postwar labor-capital accord traded shop-floor control for higher wages and benefits. Was it a good bargain for American workers?",th:"The accord was a good bargain in the short run for unionized, mostly white male industrial workers, but a bad one for the working class as a whole and in the long run, because giving up shop-floor control and a universal social vision left workers powerless when the economy changed.",b:[["For workers it covered, the accord delivered real security.","1945–46 strike wave (5M) won wage gains and union security; 1950 “Treaty of Detroit” (UAW–GM): COLAs, pensions, health insurance, multi-year contracts; labor at peak strength in the 1950s."],["Surrendering control proved costly on the shop floor.","Speed-ups and forced overtime (550K workers made 3M cars in 1946; 750K made 8M in 1970; ~15K injuries/yr); Lordstown’s 36 seconds per car and the 1972 strike; Chrysler’s Eldon plant; DRUM and the 1973 wildcats against an unresponsive UAW; the 1959 steel strike shows workers valued control enough to fight for it."],["The bargain excluded many and left labor exposed.","Employer-based benefits tied welfare to jobs and limited labor’s social vision; dual labor market (women, Black workers, service workers outside); Taft-Hartley, Operation Dixie’s failure; automation and deindustrialization in the 1970s destroyed the base, and without militancy or universal programs workers had little leverage."]],c:"The accord bought prosperity for some at the price of the power that could have protected all workers once that prosperity ended."},
+{L:"A",q:"Has the labor movement learned to meaningfully embrace and address differences between members of the working class?",th:"Only partially: the labor movement embraced differences when marginalized workers organized themselves and forced the issue, but its mainstream institutions repeatedly retreated to protecting white, male, native-born members.",b:[["Inclusive organizing produced labor’s biggest breakthroughs.","CIO constitutions banned discrimination; Communist organizers built interracial solidarity; women’s membership 200K → 800K (1935–40); UPWA and Addie Wyatt fought for Black women’s job rights."],["Mainstream institutions repeatedly failed to address difference.","Wartime hate strikes; Meany kept the AFL-CIO out of the 1963 March on Washington and tolerated discriminatory affiliates; Lavender Scare; Ocean Hill-Brownsville (1968); UAW’s response to DRUM (loyalists as strikebreakers in 1973); Chávez urged undocumented workers home."],["Since the 1960s, workers at the margins pushed labor to change.","Memphis sanitation strike and AFSCME’s fight to “overthrow Jim Crow” in labor; labor feminism, CLUW (1974), comparable worth; UFW’s multiracial organizing; Justice for Janitors and the AFL-CIO’s 2000 support for legalization."]],c:"Labor learned to embrace difference mostly when the excluded made it, so its progress has been real but uneven and driven from below."},
+{L:"A",q:"Which was the more transformative era for working women, the 1930s/1940s or the 1960s/1970s?",th:"The 1960s/1970s were more transformative, because they turned working women’s demands into lasting legal rights and new organizations, whereas many 1930s/1940s gains were wartime, conditional or reversed, though the later era’s gains increasingly benefited professional women.",b:[["The 1930s/40s opened doors but many closed again.","CIO drives raised women’s membership 200K → 800K; FLSA made state protections for women universal; WWII moved women into factory jobs. But SSA and FLSA excluded domestic workers and tied benefits to male breadwinners; after the war ~4M women left the labor force and 1M were laid off, women of color first."],["The 1960s/70s created durable rights and new movements.","Title VII (1964) and the EEOC, enforced on sex after 1968; 1973 ban on sex-segregated ads; Pregnancy Discrimination Act (1978); flight attendants ended marriage and age rules; 9to5 (“Raises, Not Roses”); domestic workers won 1974 FLSA amendments; CLUW (1974); comparable worth wins in the public sector."],["The later era’s limits show its gains were uneven.","States repealed protective laws instead of extending them; the Willmar 8 strike failed; by 2003 high-paid women’s wages grew twice as fast as others’, and the “women’s progress” story shifted to professionals."]],c:"The 1960s/70s did more to change working women’s rights, but the 1930s/40s built the organizing base that made those rights possible."},
+{L:"B",q:"Employers have often defined freedom as freedom of contract, while workers defined it as freedom from want. Which definition has the federal government tended to uphold?",th:"The federal government has mostly upheld freedom of contract; only during the New Deal, under pressure from organized workers, did it embrace freedom from want, and even then selectively, before returning to market freedom after 1947.",b:[["Before the New Deal, the state enforced freedom of contract.","Freedmen’s Bureau contracts and vagrancy laws; courts called unions illegal combinations; federal troops in 1877 and the Pullman injunction (1894) under the Sherman Act; Lochner (1905), Loewe v. Lawlor (1908), Adkins (1923)."],["The New Deal briefly adopted freedom from want, for some.","Wagner Act, Social Security, WPA, FLSA; Jones & Laughlin (1937) ended the Lochner Era; but exclusions of farm and domestic workers and benefits tied to wage work kept Black workers and women from full protection."],["After WWII the government returned to market freedom.","Taft-Hartley’s right-to-work provisions framed as individual freedom; PATCO (1981); neoliberalism’s idea of freedom as market participation; NAFTA (1994); welfare reform replaced AFDC with TANF."]],c:"Freedom from want won federal support only when workers made the cost of ignoring them too high, and even then never for all workers."},
+{L:"B",q:"Which were more effective in improving workers’ lives: political or economic strategies?",th:"Economic strategies were more effective because they created the power that made political gains real; political wins without economic leverage were weak or reversed, and labor did best when it combined the two.",b:[["Political gains without economic power proved fragile.","Workingmen’s Parties won public schooling but collapsed; NLU eight-hour laws gutted by special contracts; Progressive reforms struck down in the Lochner Era (Keating-Owen); NIRA §7(a) had no teeth."],["Economic action produced concrete gains and forced the state to act.","Lawrence 1912; 1934 strikes; Flint sit-down forced GM to honor Wagner; 1945–46 strike wave won the postwar settlements; grape boycott won contracts with 85% of growers."],["The most lasting victories fused both.","CIO’s militancy plus the Wagner Act; Memphis strike plus civil rights politics won recognition; UFW boycott then California’s ALRA (1975); public-sector workers who won laws but no right to strike were vulnerable (PATCO)."]],c:"Politics could write workers’ rights into law, but only economic power made those rights hold."},
+{L:"B",q:"From the Industrial Revolution to deindustrialization, how has the labor movement adapted (or failed to adapt) to major economic transformations?",th:"Labor has adapted to economic change only after a lag and usually through insurgent new organizations, while established institutions defended the forms suited to the previous economy.",b:[["Labor first answered industrialization by protecting skilled workers.","Industrial Revolution: trade societies, turnouts, ten-hour campaigns, Workingmen’s Parties, unions that rose and fell with the business cycle. Second Industrial Revolution: NLU, Knights of Labor, then the AFL’s craft unionism, which excluded the growing unskilled workforce."],["Mass production forced an organizational revolution.","Deskilling and Taylorism; the AFL could not organize mass-production workers; the IWW pioneered industrial unionism; the CIO broke through in steel and auto (1936–37)."],["Labor struggled to adapt to deindustrialization and globalization.","Automation, runaway shops and the 1970s oil shocks; the AFL-CIO became bureaucratic; NAFTA and global supply chains; public-sector unions, 9to5, Justice for Janitors and USAS show the new forms that emerged."]],c:"Labor has eventually reinvented itself for each new economy, but its slowness at each turn has cost it power."},
+{L:"B",q:"Immigrant workers have been both the backbone of American labor and frequent targets of exclusion, sometimes by unions themselves. Assess how struggles over nationality and citizenship shaped the labor movement.",th:"Struggles over nationality and citizenship repeatedly weakened the labor movement, because employers and the state used immigrant status to divide workers and unions often joined the exclusion, while labor’s greatest victories came when it organized across national lines.",b:[["Nativism and exclusion split the working class from the start.","1840s–50s immigration surge, Know Nothings; Chinese railroad workers paid less, the 1867 strike; labor treated the Chinese Exclusion Acts as wins; Gompers backed Asian exclusion; the NLU wanted immigration restriction."],["The state used citizenship to discipline and expel workers.","Immigration Act of 1918 and the Palmer Raids; repatriation of Mexicans in the 1930s; Japanese internment; the Bracero Program tied workers to employers; Hart-Celler (1965) pushed growers toward undocumented labor."],["Organizing across nationality produced breakthroughs.","Uprising of 20,000 (Jewish and Italian women); Lawrence 1912 (“There is no foreigner here except the capitalists”); UFW’s Mexican-Filipino alliance; Justice for Janitors and the AFL-CIO’s 2000 support for legalization."]],c:"Labor has been strongest when it treated immigrants as fellow workers rather than competitors, a lesson it learned slowly."}
+];
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const get=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
+const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const LN={A:"Second-half question",B:"Whole-course question"};
+
+/* tabs */
+let view="cards";
+function show(v){view=v;$("#cards").hidden=v!=="cards";$("#exam").hidden=v!=="exam";
+for(const b of document.querySelectorAll(".tabs button"))b.setAttribute("aria-selected",String(b.dataset.v===v));
+if(location.hash!=="#"+v)history.replaceState(null,"","#"+v);if(v==="exam")renderExam()}
+for(const b of document.querySelectorAll(".tabs button"))b.onclick=()=>show(b.dataset.v);
+addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h==="exam"||h==="cards")show(h)});
+
+/* flashcards */
+let known=new Set(get("ilr1100.known",[]));
+const F=[["all","All terms"],...Object.entries(E),["essays","Essay questions"],["learn","Still learning"]];
+let filt="all",deck=[],pos=0,flipped=false;
+$("#chips").innerHTML=F.map(([k,n])=>`<button data-f="${k}" aria-pressed="${k==="all"}">${n}</button>`).join("");
+for(const b of document.querySelectorAll("#chips button"))b.onclick=()=>{filt=b.dataset.f;for(const x of document.querySelectorAll("#chips button"))x.setAttribute("aria-pressed",String(x===b));build()};
+function build(){
+if(filt==="essays")deck=Q.map((q,i)=>({k:"q",i}));
+else deck=T.map((t,i)=>({k:"t",i})).filter(x=>filt==="all"?true:filt==="learn"?!known.has(T[x.i][0]):T[x.i][1]===filt);
+pos=0;flipped=false;render()}
+function render(){
+const c=$("#card");
+if(!deck.length){c.innerHTML='<div class="face front"><h2>All clear</h2><p class="hint">Every term here is marked “got it”. Pick another set, or take the practice exam.</p></div>';$("#count").textContent="0 / 0";return}
+const it=deck[pos];
+if(it.k==="t"){const[n,e,w,wh,s]=T[it.i];
+c.innerHTML=flipped?`<div class="face back"><p class="tag">${E[e]}</p><h3>${n}</h3><dl><dt>Who / what</dt><dd>${w}</dd><dt>When</dt><dd>${wh}</dd><dt>Significance</dt><dd>${s}</dd></dl></div>`
+:`<div class="face front"><p class="tag">${E[e]}</p><h2>${n}</h2><p class="hint">Say what it is, when, and why it matters. Then flip.</p>${known.has(n)?'<p class="kn">✓ Got it</p>':""}</div>`;
+$("#know").textContent=known.has(n)?"Unmark":"Got it";$("#know").disabled=false}
+else{const q=Q[it.i];
+c.innerHTML=flipped?`<div class="face back out"><p class="tag">${LN[q.L]} · sample outline</p><p><b>Thesis:</b> ${q.th}</p><ol>${q.b.map(([t,ev])=>`<li><b>${t}</b> ${ev}</li>`).join("")}</ol><p><b>Conclusion:</b> ${q.c}</p><p class="mut" style="font-size:14px">One defensible position built from the slides. The professor says there’s no right answer: argue your own, conditionally if you like.</p></div>`
+:`<div class="face front"><p class="tag">${LN[q.L]}</p><p class="q">${q.q}</p><p class="hint">Draft a thesis and 2–4 topic sentences in your head. Then flip.</p></div>`;
+$("#know").disabled=true;$("#know").textContent="Got it"}
+$("#count").textContent=`${pos+1} / ${deck.length}`}
+const flip=()=>{flipped=!flipped;render()};
+const move=d=>{if(!deck.length)return;pos=(pos+d+deck.length)%deck.length;flipped=false;render()};
+const mark=()=>{const it=deck[pos];if(!it||it.k!=="t")return;const n=T[it.i][0];known.has(n)?known.delete(n):known.add(n);put("ilr1100.known",[...known]);
+if(filt==="learn"&&known.has(n)){deck.splice(pos,1);if(pos>=deck.length)pos=0;flipped=false;render()}else move(1)};
+$("#card").onclick=flip;$("#flip").onclick=flip;$("#prev").onclick=()=>move(-1);$("#next").onclick=()=>move(1);
+$("#shuf").onclick=()=>{shuffle(deck);pos=0;flipped=false;render()};$("#know").onclick=mark;
+addEventListener("keydown",e=>{if(view!=="cards"||/TEXTAREA|SELECT|INPUT/.test(e.target.tagName))return;
+if(e.key==="ArrowRight")move(1);else if(e.key==="ArrowLeft")move(-1);else if(e.key===" "||e.key==="Enter"){if(e.target.tagName==="BUTTON"&&e.key==="Enter")return;e.preventDefault();flip()}else if(e.key==="k"||e.key==="K")mark()});
+build();
+
+/* Claude grading */
+let samp=null,sampDone=false;
+const sampP=(window.claude&&claude.use?claude.use("sample"):Promise.resolve(null)).then(s=>{samp=s;sampDone=true;return s}).catch(()=>{sampDone=true;return null});
+const waitSamp=()=>Promise.race([sampP,new Promise(r=>setTimeout(()=>r(null),45000))]);
+
+/* exam */
+let X=get("ilr1100.exam",null);
+const save=()=>put("ilr1100.exam",X);
+const ex=$("#ex");
+function newExam(){
+const ti=shuffle([...T.keys()]).slice(0,10);
+const A=shuffle(Q.map((q,i)=>i).filter(i=>Q[i].L==="A")),B=shuffle(Q.map((q,i)=>i).filter(i=>Q[i].L==="B"));
+const extra=shuffle([...A.slice(1),...B.slice(1)])[0];
+const es=[A[0],B[0],extra].sort((a,b)=>a-b);
+X={terms:ti,essays:es,ans:Array(13).fill(""),step:0,stage:"take",g:null};save();renderExam();scrollTo(0,0)}
+const words=s=>(s.trim().match(/\S+/g)||[]).length;
+
+function renderExam(){
+if(!X||!X.stage){ex.innerHTML=intro();bindIntro();return}
+if(X.stage==="take"){ex.innerHTML=take();bindTake();return}
+ex.innerHTML=results();bindResults()}
+
+function intro(){return `<div class="intro"><div>
+<p class="tag">Practice final · untimed</p><h2>Ten terms, then three essays</h2>
+<p style="max-width:60ch">Questions come one at a time, in order, like the real exam. You get 10 random terms from the list, then three essay prompts, with at least one from each essay list. Nothing is timed. When you finish, Claude grades every answer against the study guide’s requirements and the course material, drops your two lowest terms, and scores you out of 32.</p>
+<div class="row"><button class="p" id="start">Start a new exam</button></div>
+<p class="mut" style="font-size:14px;margin-top:14px">Your answers save in this browser as you type, so you can leave and come back.</p>
+</div>
+<div class="box"><h3>Format, from the study guide</h3><ul>
+<li><b>Terms (8 pts):</b> for each of 10, explain A. who/what it is, B. the time period, C. its significance to labor history. Bullets are fine. Quarter-point partial credit; lowest two dropped.</li>
+<li><b>Essays (3 × 8 pts):</b> a clear, specific thesis; 2–4 body paragraphs with topic sentences that work as sub-arguments, backed by specific evidence; a short conclusion. Disorganized essays lose points.</li>
+<li><b>Real-exam pace:</b> 3–5 min per term, 25–30 min per essay.</li></ul></div></div>`}
+function bindIntro(){$("#start").onclick=newExam}
+
+function take(){
+const s=X.step,isT=s<10,pct=Math.round((X.ans.filter(a=>a.trim()).length/13)*100);
+const pills=X.ans.map((a,i)=>`<button data-s="${i}" class="${i===s?"cur":a.trim()?"done":""}" aria-label="${i<10?"Term "+(i+1):"Essay "+(i-9)}">${i<10?i+1:"E"+(i-9)}</button>`).join("");
+let head;
+if(isT){const[n]=T[X.terms[s]];head=`<p class="tag">Part I · Term identification ${s+1} of 10</p><h2 class="qh">${n}</h2><ul class="abc"><li>A. Who / what</li><li>B. Time period</li><li>C. Significance to labor history</li></ul>`}
+else{const q=Q[X.essays[s-10]];head=`<p class="tag">Part II · Essay ${s-9} of 3 · ${LN[q.L]}</p><p class="qe">${q.q}</p><ul class="abc"><li>Specific thesis</li><li>2–4 body paragraphs, topic sentences as sub-arguments</li><li>Specific historical evidence</li><li>Short conclusion</li></ul>`}
+const nextLbl=s===9?"Go to essays":s===12?"Finish exam":isT?"Next term":"Next essay";
+return `<div class="prog"><div style="width:${pct}%"></div></div><div class="pills">${pills}</div>${head}
+<textarea id="ans" rows="${isT?9:20}" placeholder="${isT?"Bullets are fine: what it is, when, why it matters…":"Thesis first, no long intro. Then body paragraphs and a one-line conclusion…"}">${esc(X.ans[s])}</textarea>
+<div class="nav"><button id="back" ${s===0?"disabled":""}>Back</button><span class="mut" id="wc">${words(X.ans[s])} words</span><span class="sp"></span><button class="p" id="nx">${nextLbl}</button></div>
+<div id="conf"></div>
+<p style="margin-top:22px"><button id="quit" style="border-width:1.5px;font-size:14px;min-height:40px">Abandon and start over</button></p>`}
+function bindTake(){
+const ta=$("#ans");ta.oninput=()=>{X.ans[X.step]=ta.value;save();$("#wc").textContent=words(ta.value)+" words"};
+const go=i=>{X.step=i;save();renderExam();scrollTo(0,0);setTimeout(()=>{const t=$("#ans");if(t)t.focus()},0)};
+$("#back").onclick=()=>go(X.step-1);
+for(const p of document.querySelectorAll(".pills button"))p.onclick=()=>go(+p.dataset.s);
+$("#nx").onclick=()=>{if(X.step<12)return go(X.step+1);
+const blank=X.ans.map((a,i)=>a.trim()?null:(i<10?"Term "+(i+1):"Essay "+(i-9))).filter(Boolean);
+$("#conf").innerHTML=`<div class="warn"><p style="margin:0 0 10px"><b>Submit for grading?</b> ${blank.length?`Still blank (scored 0): ${blank.join(", ")}.`:"Every question has an answer."} You can’t edit after submitting.</p><div class="row" style="margin:0"><button class="p" id="sub">Grade my exam</button><button id="keep">Keep working</button></div></div>`;
+$("#sub").onclick=grade;$("#keep").onclick=()=>{$("#conf").innerHTML=""}};
+$("#quit").onclick=()=>{$("#conf").innerHTML=`<div class="warn"><p style="margin:0 0 10px">Delete these answers and return to the start?</p><div class="row" style="margin:0"><button class="p" id="yq">Yes, start over</button><button id="nq">Cancel</button></div></div>`;
+$("#yq").onclick=()=>{X=null;save();renderExam()};$("#nq").onclick=()=>{$("#conf").innerHTML=""}}}
+
+const KEY=i=>{const[n,,w,wh,s]=T[i];return `${n}\n  WHAT: ${w}\n  WHEN: ${wh}\n  SIGNIFICANCE: ${s}`};
+const SAMPLE_TERMS=`Elizabeth Gurley Flynn was an activist and organizer with the Wobblies (the IWW) in the early twentieth century. She was particularly active in the Wobblies' free speech fights and the textile strikes in Lawrence, MA and Paterson, NJ and dropped out of school to devote herself fully to organizing. Active at the height of IWW strength, Gurley Flynn symbolizes the galvanizing potential of the Wobblies' industrial unionism, which would face repression in the first Red Scare, but which organizers would turn to again in the 1930s.
+
+The National Labor Relations Act (NLRA), passed in 1935, was New Deal legislation that guaranteed private-sector workers the right to form unions, bargain collectively, and engage in concerted activity. It created the NLRB to oversee elections and protect workers from employer retaliation. The NLRA enabled mass organizing campaigns in auto, steel, and other major industries and helped produce the period of high union density and rising working-class living standards. It also had limitations. Agricultural and domestic workers were excluded, shaping long-term racial inequalities in labor rights, and later amendments like Taft-Hartley (1947) narrowed union power. The NLRA showed how law could both empower and constrain worker movements.`;
+const SAMPLE_ESSAY=`Prompt: Was the rise of public-sector unionism a lifeline for the labor movement or the beginning of its fragmentation?
+
+The rise of public-sector unionism was a lifeline for the labor movement, channeling the energy of women and workers of color, groups the movement had long neglected. But because public-sector bargaining rights were both bestowed and tightly constrained by the state, their legal origins foreshadowed the challenges public-sector workers would face and the ultimate limitations of public-sector unionism.
+
+Public-sector unionism revitalized labor by drawing new constituencies into a movement otherwise in steep decline. [Evidence: automation, globalization and plant relocation eliminated industrial jobs while government employment expanded; JFK's Executive Order 10988 and state bargaining laws; rapid growth bringing women and workers of color to the center; teaching the most unionized occupation by the 1970s, over a thousand teacher strikes 1960-1980.] In these ways, public-sector unionism became the main source of new energy and membership at a moment when private-sector unionism was shrinking.
+
+Yet because public-sector bargaining rights were created through executive orders and state laws that sharply limited what workers could bargain over and how they could enforce their demands, their promise was limited from the start. [Evidence: federal employees could not strike or bargain over wages, benefits, staffing; state and local limits and bans; PATCO 1981 — Reagan declared the strike illegal and fired more than 11,000 workers.] PATCO showed how easily the state could withdraw rights it had granted and how fragile public-sector union power could be.
+
+Public-sector unionism revived labor at a critical moment, but its power rested on rights granted and tightly circumscribed by the state, leaving it vulnerable even as it expanded.`;
+
+async function grade(){
+X.stage="grading";X.g={terms:null,essays:[null,null,null],note:""};save();renderExam();scrollTo(0,0);
+const s=await waitSamp();
+if(!s){X.g.terms=X.terms.map(()=>({manual:true,score:null}));X.g.essays=[0,1,2].map(()=>({manual:true,score:null}));X.g.note="Claude grading isn’t available in this view, so the answer key is shown beside each answer. Score yourself with the menus.";X.stage="done";save();renderExam();return}
+const jobs=[gradeTerms(s),...[0,1,2].map(k=>gradeEssay(s,k))];
+await Promise.allSettled(jobs);X.stage="done";save();renderExam()}
+
+async function gradeTerms(s){
+const items=X.terms.map((ti,k)=>`#${k} TERM: ${T[ti][0]}\nSTUDENT ANSWER:\n"""${X.ans[k].trim()||"(blank)"}"""`).join("\n\n");
+const keys=X.terms.map((ti,k)=>`#${k} ${KEY(ti)}`).join("\n\n");
+const prompt=`You are a fair but rigorous TA grading the term identifications on the ILRGL 1100 (Introduction to U.S. Labor History, Cornell ILR School) final exam.
+
+REQUIREMENTS FROM THE PROFESSOR'S STUDY GUIDE: For each term the student must explain (A) who/what it is, (B) the time period in which it is/was relevant, and (C) its significance to labor history: how it shaped labor history and/or how it demonstrates a larger theme from class. Exact dates aren't expected; the decade is normally fine, and for some terms a rougher period is fine ("the decades after the Civil War"), but more specific is better. Bullet points are acceptable. Each term is worth 1 point with partial credit in quarters: 0, 0.25, 0.5, 0.75, 1.
+
+SCORING GUIDE: 1 = all three parts clearly and accurately addressed with specific detail. Take off roughly 0.25 for each part that is thin, vague or has a factual error, and about 0.25–0.5 for a part that is missing (significance missing or purely generic is the most common loss). Blank or entirely wrong = 0. Students don't need to match the key; any accurate, course-relevant detail counts.
+
+FULL-CREDIT SAMPLES THE PROFESSOR SHARED (for calibration):
+${SAMPLE_TERMS}
+
+ANSWER KEY (built from the lecture slides):
+${keys}
+
+STUDENT ANSWERS:
+${items}
+
+Return only JSON: {"items":[{"i":0,"score":0.75,"what":"ok","when":"partial","sig":"ok","feedback":"One or two specific sentences: what earned credit and exactly what to add or fix."}, ...]} with one item per term in order, i from 0 to 9. "what", "when" and "sig" are each "ok", "partial" or "missing".`;
+try{const r=await s.json(prompt,{modelTier:"default"});const arr=(r&&r.items)||[];
+X.g.terms=X.terms.map((ti,k)=>{const it=arr.find(x=>x&&+x.i===k)||arr[k];if(!it||typeof it.score!=="number")return{manual:true,score:null};
+return{score:Math.max(0,Math.min(1,Math.round(it.score*4)/4)),what:it.what,when:it.when,sig:it.sig,feedback:String(it.feedback||"")}})}
+catch(e){X.g.terms=X.terms.map(()=>({manual:true,score:null}));X.g.note=e&&e.code==="rate_limited"?"Claude is rate-limited right now. Self-score below, or try regrading in a few minutes.":"Some answers couldn’t be graded automatically. Self-score those with the menus."}
+save();if(X.stage!=="take")renderExam()}
+
+async function gradeEssay(s,k){
+const q=Q[X.essays[k]],ans=X.ans[10+k].trim();
+if(!ans){X.g.essays[k]={score:0,thesis:"No essay written.",structure:"",evidence:"",analysis:"",strengths:[],fixes:["Write a thesis and at least two body paragraphs."],better:""};save();renderExam();return}
+const outline=`Thesis idea: ${q.th}\n`+q.b.map(([t,ev],i)=>`Paragraph ${i+1}: ${t} Evidence: ${ev}`).join("\n");
+const prompt=`You are a fair but rigorous TA grading one essay from the ILRGL 1100 (Introduction to U.S. Labor History, Cornell ILR School) final exam. Students write each essay in about 25–30 minutes, so expect a focused exam essay, not a polished paper.
+
+THE PROFESSOR'S REQUIREMENTS (study guide):
+- Questions invite the student to take a position or analyze a tension, drawing on content across several weeks. No right or wrong answer; conditional answers are encouraged ("in X cases yes, in Y cases no"), but the student must explain their analytical framework.
+- A clear and specific thesis statement; no time wasted restating the question in a long introduction.
+- 2–4 body paragraphs with topic sentences and specific historical evidence that supports the topic sentence and the thesis. Topic sentences must work as sub-arguments of the thesis and must not just introduce a new piece of evidence.
+- A short conclusion (one sentence is enough).
+- Points are deducted for essays that are not clearly organized.
+- Draw only on course content (lecture, readings, section). ${q.L==="B"?"This is a whole-course question: the answer must draw on multiple historical eras.":"This question focuses on the second half of the course (1930s onward)."}
+- Worth 8 points.
+
+QUESTION: ${q.q}
+
+FULL-CREDIT SAMPLE ESSAY THE PROFESSOR SHARED (different prompt; evidence abbreviated in brackets):
+${SAMPLE_ESSAY}
+
+IN-COURSE MATERIAL RELEVANT TO THIS QUESTION (one possible approach; the student may argue anything, and other accurate course content counts, including readings you can't see):
+${outline}
+
+STUDENT ESSAY:
+"""${ans}"""
+
+Score out of 8 in half points. Guide: 7.5–8 meets every requirement with a specific, arguable thesis, well-built paragraphs and precise evidence; 6–7 solid but one element weaker; 4–5.5 real gaps (vague or descriptive thesis, thin or inaccurate evidence, topic sentences that are just evidence, missing conclusion, disorganized, one era only on a whole-course question); 1–3.5 minimal; 0 blank or off-topic. Flag any factual errors.
+
+Return only JSON: {"score":6.5,"thesis":"1–2 sentences on the thesis","structure":"1–2 sentences on organization and topic sentences","evidence":"1–2 sentences on the specificity and accuracy of evidence","analysis":"1–2 sentences on the argument and framework","strengths":["..."],"fixes":["concrete, specific fix", "..."],"better":"A stronger thesis the student could have written, in the direction they chose"}`;
+try{const r=await s.json(prompt,{modelTier:"complex"});
+if(!r||typeof r.score!=="number")throw 0;
+X.g.essays[k]={score:Math.max(0,Math.min(8,Math.round(r.score*2)/2)),thesis:r.thesis,structure:r.structure,evidence:r.evidence,analysis:r.analysis,strengths:Array.isArray(r.strengths)?r.strengths:[],fixes:Array.isArray(r.fixes)?r.fixes:[],better:r.better}}
+catch(e){X.g.essays[k]={manual:true,score:null};if(!X.g.note)X.g.note="Some answers couldn’t be graded automatically. Self-score those with the menus."}
+save();if(X.stage!=="take")renderExam()}
+
+function totals(){
+const g=X.g;const ts=(g.terms||[]).map(t=>t&&typeof t.score==="number"?t.score:null);
+const known=ts.every(v=>v!==null)&&ts.length===10;
+const order=ts.map((v,i)=>[v??0,i]).sort((a,b)=>a[0]-b[0]);const drop=new Set(order.slice(0,2).map(x=>x[1]));
+const tSum=ts.reduce((a,v,i)=>a+(drop.has(i)?0:(v||0)),0);
+const es=g.essays.map(e=>e&&typeof e.score==="number"?e.score:null);const eKnown=es.every(v=>v!==null);
+const eSum=es.reduce((a,v)=>a+(v||0),0);
+return{tSum,eSum,drop,ready:known&&eKnown,tReady:known,eReady:eKnown}}
+const fmt=n=>(Math.round(n*100)/100).toString();
+const optsT=v=>[0,.25,.5,.75,1].map(o=>`<option value="${o}" ${v===o?"selected":""}>${o}</option>`).join("");
+const optsE=v=>Array.from({length:17},(_,i)=>i/2).map(o=>`<option value="${o}" ${v===o?"selected":""}>${o}</option>`).join("");
+const chk=(lbl,v)=>v?`<span class="c-${esc(v)}">${lbl}: ${v==="ok"?"✓":v==="partial"?"partial":"missing"}</span>`:"";
+
+function results(){
+const g=X.g,tt=totals(),grading=X.stage==="grading";
+const pct=Math.round((tt.tSum+tt.eSum)/32*100);
+let h=`<p class="tag">${grading?"Grading in progress…":"Your results"}</p><h2 class="qh">${grading?"Claude is reading your exam":tt.ready?pct+"% · "+fmt(tt.tSum+tt.eSum)+" / 32":"Finish scoring below"}</h2>
+${g.note?`<div class="warn" style="margin-bottom:16px">${esc(g.note)}</div>`:""}
+<div class="score"><div><b>${tt.tReady?fmt(tt.tSum):"—"}<small style="font-size:.5em"> / 8</small></b><span>Terms (lowest 2 dropped)</span></div><div><b>${tt.eReady?fmt(tt.eSum):"—"}<small style="font-size:.5em"> / 24</small></b><span>Essays</span></div><div><b>${tt.ready?fmt(tt.tSum+tt.eSum):"—"}<small style="font-size:.5em"> / 32</small></b><span>Total</span></div></div>
+<p class="mut" style="font-size:14px;margin-top:-12px">Graded by Claude against the study guide’s requirements and the lecture slides: a practice estimate, not your professor’s grade.</p>
+<h2 style="font-size:30px;margin:26px 0 6px">Part I · Terms</h2>`;
+X.terms.forEach((ti,k)=>{const r=g.terms?g.terms[k]:null,n=T[ti][0],dr=tt.tReady&&tt.drop.has(k);
+h+=`<div class="res ${dr?"dropped":""}"><h3><span>${k+1}. ${n}</span><span class="pts">${r==null?"…":r.manual?`<select data-t="${k}" aria-label="Score for ${esc(n)}"><option value="">score</option>${optsT(r.score)}</select>`:fmt(r.score)+" / 1"}${dr?" · dropped":""}</span></h3>
+${r&&!r.manual?`<div class="chk">${chk("What",r.what)}${chk("When",r.when)}${chk("Significance",r.sig)}</div><div class="fb"><p>${esc(r.feedback)}</p></div>`:r==null?`<p class="wait">Grading…</p>`:""}
+<div class="yours">${esc(X.ans[k].trim()||"(blank)")}</div>
+<details ${r&&r.manual?"open":""}><summary>Answer key</summary><dl style="margin-top:8px"><dt>Who / what</dt><dd>${T[ti][2]}</dd><dt>When</dt><dd>${T[ti][3]}</dd><dt>Significance</dt><dd>${T[ti][4]}</dd></dl></details></div>`});
+h+=`<h2 style="font-size:30px;margin:30px 0 6px">Part II · Essays</h2>`;
+X.essays.forEach((qi,k)=>{const q=Q[qi],r=g.essays[k];
+h+=`<div class="res"><h3><span>Essay ${k+1}</span><span class="pts">${r==null?"…":r.manual?`<select data-e="${k}" aria-label="Score for essay ${k+1}"><option value="">score</option>${optsE(r.score)}</select>`:fmt(r.score)+" / 8"}</span></h3>
+<p class="tag" style="margin-top:4px">${LN[q.L]}</p><p style="font-weight:700;max-width:70ch;margin:0 0 8px">${q.q}</p>
+${r==null?`<p class="wait">Grading…</p>`:r.manual?"":`<div class="fb"><p><b>Thesis.</b> ${esc(r.thesis)}</p>${r.structure?`<p><b>Organization.</b> ${esc(r.structure)}</p>`:""}${r.evidence?`<p><b>Evidence.</b> ${esc(r.evidence)}</p>`:""}${r.analysis?`<p><b>Argument.</b> ${esc(r.analysis)}</p>`:""}
+${r.strengths.length?`<p><b>What worked</b></p><ul>${r.strengths.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}${r.fixes.length?`<p><b>To raise the score</b></p><ul>${r.fixes.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}${r.better?`<p><b>A stronger thesis:</b> ${esc(r.better)}</p>`:""}</div>`}
+<details><summary>Your essay</summary><div class="yours">${esc(X.ans[10+k].trim()||"(blank)")}</div></details>
+<details ${r&&r.manual?"open":""}><summary>Sample outline from the slides</summary><div class="out" style="margin-top:8px"><p><b>Thesis:</b> ${q.th}</p><ol>${q.b.map(([t,ev])=>`<li><b>${t}</b> ${ev}</li>`).join("")}</ol><p><b>Conclusion:</b> ${q.c}</p></div></details></div>`});
+if(!grading)h+=`<div class="row" style="margin-top:26px"><button class="p" id="again">Take a new exam</button>${X.g.terms&&X.g.terms.some(t=>t.manual)||X.g.essays.some(e=>e&&e.manual)?`<button id="regrade">Try Claude grading again</button>`:""}<button id="study">Back to flashcards</button></div>`;
+return h}
+function bindResults(){
+for(const s of document.querySelectorAll("select[data-t]"))s.onchange=()=>{X.g.terms[+s.dataset.t].score=s.value===""?null:+s.value;save();renderExam()};
+for(const s of document.querySelectorAll("select[data-e]"))s.onchange=()=>{X.g.essays[+s.dataset.e].score=s.value===""?null:+s.value;save();renderExam()};
+const a=$("#again");if(a)a.onclick=newExam;const st=$("#study");if(st)st.onclick=()=>show("cards");
+const rg=$("#regrade");if(rg)rg.onclick=grade}
+
+if(X&&X.stage==="grading"){X.stage="take";X.step=12;save()}
+const h0=location.hash.slice(1);show(h0==="exam"?"exam":"cards");
+}
+</script>
+</body></html>
